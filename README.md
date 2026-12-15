@@ -138,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/dusa-neeraj/Leet-Code-Solutions/tree/master/0009-palindrome-number) |
 | [0050-powx-n](https://github.com/dusa-neeraj/Leet-Code-Solutions/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/dusa-neeraj/Leet-Code-Solutions/tree/master/0069-sqrtx) |
+| [0231-power-of-two](https://github.com/dusa-neeraj/Leet-Code-Solutions/tree/master/0231-power-of-two) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/dusa-neeraj/Leet-Code-Solutions/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Newton's Method
 |  |
@@ -152,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/dusa-neeraj/Leet-Code-Solutions/tree/master/0002-add-two-numbers) |
 | [0050-powx-n](https://github.com/dusa-neeraj/Leet-Code-Solutions/tree/master/0050-powx-n) |
+| [0231-power-of-two](https://github.com/dusa-neeraj/Leet-Code-Solutions/tree/master/0231-power-of-two) |
 ## String
 |  |
 | ------- |
@@ -204,5 +206,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0231-power-of-two](https://github.com/dusa-neeraj/Leet-Code-Solutions/tree/master/0231-power-of-two) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/dusa-neeraj/Leet-Code-Solutions/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 <!---LeetCode Topics End-->
