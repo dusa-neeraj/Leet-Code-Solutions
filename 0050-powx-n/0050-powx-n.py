@@ -1,19 +1,14 @@
 class Solution(object):
     def myPow(self, x, n):
+        if n == 0:
+            return 1
 
-        negative = n < 0
-        n = abs(n)
+        if n < 0:
+            return 1 / self.myPow(x, -n)
 
-        result = 1.0
+        half = self.myPow(x, n // 2)
 
-        while n > 0:
-            if n % 2 == 1:
-                result *= x
+        if n % 2 == 0:
+            return half * half
 
-            x *= x
-            n //= 2
-
-        if negative:
-            return 1.0 / result
-
-        return result
+        return half * half * x
