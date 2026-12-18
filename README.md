@@ -142,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/dusa-neeraj/Leet-Code-Solutions/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/dusa-neeraj/Leet-Code-Solutions/tree/master/0342-power-of-four) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/dusa-neeraj/Leet-Code-Solutions/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
+| [1922-count-good-numbers](https://github.com/dusa-neeraj/Leet-Code-Solutions/tree/master/1922-count-good-numbers) |
 ## Newton's Method
 |  |
 | ------- |
@@ -157,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/dusa-neeraj/Leet-Code-Solutions/tree/master/0050-powx-n) |
 | [0231-power-of-two](https://github.com/dusa-neeraj/Leet-Code-Solutions/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/dusa-neeraj/Leet-Code-Solutions/tree/master/0342-power-of-four) |
+| [1922-count-good-numbers](https://github.com/dusa-neeraj/Leet-Code-Solutions/tree/master/1922-count-good-numbers) |
 ## String
 |  |
 | ------- |
