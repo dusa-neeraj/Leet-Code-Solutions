@@ -2,20 +2,18 @@ class Solution:
     def combinationSum(self, candidates, target):
         result = []
 
-        def com(ind, target, D):
-            if target == 0:
-                result.append(D[:])
+        def backtrack(start,combination,total):
+            if total==target:
+                result.append(combination[:])
                 return
 
-            if ind == len(candidates):
+            if total>target:
                 return
 
-            if candidates[ind] <= target:
-                D.append(candidates[ind])
-                com(ind, target - candidates[ind], D)
-                D.pop()
+            for i in range(start,len(candidates)):
+                combination.append(candidates[i])
+                backtrack(i,combination,total+candidates[i])
+                combination.pop()
 
-            com(ind + 1, target, D)
-
-        com(0, target, [])
+        backtrack(0,[],0)
         return result
